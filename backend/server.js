@@ -1,11 +1,12 @@
 // ======== Package Imports ========= //
-const express = require("express");
-const mysql = require("mysql2");
-require("dotenv").config();
-const cors = require("cors");
+import express from 'express';
+import mysql from 'mysql2';
+import dotenv from 'dotenv';
+import cors from 'cors';
 
 // Enable express
 const app = express();
+dotenv.config();
 
 // ========== Middleware ============= //
 app.use(cors());
@@ -18,7 +19,7 @@ const pool = mysql.createPool({
   password: process.env.MYSQL_PASSWORD, // your password for root
   database: process.env.MYSQL_DATABASE, // database name
   waitForConnections: true,
-  connectionLimit: 10,
+  connectionLimit: 1,
   queueLimit: 0,
 });
 
