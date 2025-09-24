@@ -48,7 +48,7 @@ app.post('/api/login', (req, res) => {
 
     // STORING VALUES FROM THE FRONTEND
     const email = req.body.email; // e.g "rob@dvds.com"
-    const password = req.body.password; // e.g. "rob123"
+    const password = req.body.password; // e.g. "123"
     // const { email, password } = req.body; // This can also be done with object destructuring
 
     // THE QUERY
@@ -64,7 +64,7 @@ app.post('/api/login', (req, res) => {
       }
 
       // HANDLING THE RESULT
-      // If it was successful we will get back an array with the data e.g. [{id: 1, name: "Billy", email: "rob@dvds.com", password: "rob123"}]
+      // If it was successful we will get back an array with the data e.g. [{id: 1, name: "Billy", email: "rob@dvds.com", password: "123"}]
       // If it was unsuccessful we will get back an empty array, which has a length of 0 - this is how we can choose what status to send back
 
       // Unsuccessful login - we are returned an empty array
